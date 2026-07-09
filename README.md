@@ -11,8 +11,6 @@ Llama, Mistral). Mostly Python and TypeScript.
 ### Recognition
 
 - **TON AI Hackathon** — Winner, 2026 · *Imago — LLM Inference Marketplace*
-- **Solana Foundation Hackathon** — Winner, 2026 · *RWA Wallet — tokenized real-world assets*
-- **TON Foundation & TOP.co** — Grant, 2025 · *local LLM infrastructure*
 
 ### Selected work
 
